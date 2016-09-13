@@ -13,3 +13,9 @@
 * **Web Developer:** _Sai Ram_
 * **Web Developer:** _Ajith Sahkaria_
 * **Quality Assurance:** _Ananth Vinoth_
+
+##Guest Contributors
+* **Mobile Developer:** _Paul Wisdom_
+* **Web Developer:** _Paul Hawley_
+* **PR/Marketing:** _Madison Campbell_
+* **Scrum Master:** _Hala Saleh_
