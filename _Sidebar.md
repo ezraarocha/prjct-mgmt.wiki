@@ -1,3 +1,4 @@
+<img><img src="http://i.imgur.com/hUIKhbs.png" width="100" height="100" />
 ### Wiki
 
 * **[Home](https://github.com/ezraarocha/prjct-mgmt/wiki)**
