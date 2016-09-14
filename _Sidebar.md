@@ -1,8 +1,8 @@
-## Wiki
+### Wiki
 
 * **[Home](https://github.com/ezraarocha/prjct-mgmt/wiki)**
 
-## Organization & How To's
+### Organization & How To's
 
 * **[Pipelines](https://github.com/ezraarocha/prjct-mgmt/wiki/Pipelines)**
 * **[Labels](https://github.com/ezraarocha/prjct-mgmt/wiki/Labels)**
