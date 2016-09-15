@@ -15,7 +15,7 @@
 * Tasks are placed here after they have been _labeled and validated/prioritized_. In order for these issues to be moved to the next pipeline, Backlog Sprint, they need a milestone.
 
 ### Backlog Sprint
-* Tasks are placed here when they _receive a milestone_ and are waiting to be _assigned_ to a team member. In order to move these issues to In Progress, the assignee must NOT have any other assignments In Progress.
+* Tasks are placed here when they _receive a milestone & estimate_ and are waiting to be _assigned_ to a team member. In order to move these issues to In Progress, the assignee must NOT have any other assignments In Progress.
 
 ### In Progress
 * These tasks are assigned to a teammate and are currently being worked on. _Only one task per teammate_ is allowed in this pipeline at a time. If the task is not being worked on it needs to be placed in Backlog Sprint. If the task is ready for review it needs to be moved to the next pipelines, which is Review.
